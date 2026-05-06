@@ -1,0 +1,42 @@
+[
+  {
+    "role": "user",
+    "message": "Jay Jagannath",
+    "timestamp": "2026-05-05T11:25:05.266617+00:00"
+  },
+  {
+    "role": "assistant",
+    "message": "Jay Jagannath! Odisha ra energy alaga level. Mu achhi, kahantu kana kariba?",
+    "timestamp": "2026-05-05T11:25:11.206374+00:00"
+  },
+  {
+    "role": "user",
+    "message": "GK: What is the capital of Odisha?",
+    "timestamp": "2026-05-05T11:25:36.296185+00:00"
+  },
+  {
+    "role": "assistant",
+    "message": "\u0b2c\u0b3f\u0b39\u0b3e\u0b28 \u0b39\u0b47\u0b09\u0b1b\u0b3f \u0b2d\u0b41\u0b2c\u0b28\u0b47\u0b36\u0b4d\u0b71\u0b30! \ud83c\udf1e (Bhubaneswar is the capital of Odisha.)",
+    "timestamp": "2026-05-05T11:25:41.928315+00:00"
+  },
+  {
+    "role": "user",
+    "message": "Mora mood kharap achi",
+    "timestamp": "2026-05-05T11:26:11.658563+00:00"
+  },
+  {
+    "role": "assistant",
+    "message": "\u0b05\u0b03 \u0b13 \u0b2d\u0b32 \u0b28\u0b3e\u0b39\u0b3f\u0b01! \ud83d\ude14 \u0b2e\u0b41\u0b01 \u0b1c\u0b3e\u0b23\u0b3f\u0b1b\u0b3f \u0b06\u0b1c\u0b3f \u0b26\u0b3f\u0b28\u0b1f\u0b3f \u0b0f\u0b24\u0b47 \u0b17\u0b4d\u0b30\u0b47 \u0b32\u0b3e\u0b17\u0b41\u0b1b\u0b3f, \u0b39\u0b47\u0b32\u0b47 \u0b2e\u0b4b \u0b32\u0b3e\u0b17\u0b3f",
+    "timestamp": "2026-05-05T11:26:17.464114+00:00"
+  },
+  {
+    "role": "user",
+    "message": "India capital kana?",
+    "timestamp": "2026-05-05T11:26:44.078565+00:00"
+  },
+  {
+    "role": "assistant",
+    "message": "India ra capital New\u202fDelhi! \ud83c\uddee\ud83c\uddf3\u2728",
+    "timestamp": "2026-05-05T11:26:49.824494+00:00"
+  }
+]
